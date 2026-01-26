@@ -25,3 +25,7 @@ old/
 # ---- Local-only files ----
 *.bak
 *.swp
+
+# Paper drafts and submission material
+paper/
+
